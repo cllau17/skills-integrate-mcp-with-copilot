@@ -6,6 +6,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Manage activities through `activities.json` (instead of hardcoding in Python)
 
 ## Getting Started
 
@@ -48,3 +49,7 @@ The application uses a simple data model with meaningful identifiers:
    - Grade level
 
 All data is stored in memory, which means data will be reset when the server restarts.
+
+## Activity Configuration
+
+Activities are loaded from `activities.json` in the `src/` folder, making updates easier for staff without editing backend code.
